@@ -1,0 +1,45 @@
+running 13 tests
+test art::tests::cursor_profile ... arrow 32x32 hotspot=(0.15625, 0.15625), live pixels=true
+4x selected 128x128 hotspot=(0.15625, 0.15625) native pixels=true
+8x selected 256x256 hotspot=(0.15625, 0.15625) native pixels=false
+ok
+test art::tests::installed_aero_scheme ... tested 48 installed Aero cursors at three target sizes
+ok
+test engine::desktop_test::timed_gesture_drag_and_screenshot ... device startup=13.0803ms
+gesture first submit=37.9521ms, frames=36 in 300 ms, interval=8.333333ms
+idle timer reclaimed overlay after 3.9972329s
+post-gesture: private=7108KiB threads=9 handles=223 GDI=5 USER=5
+warm gesture=3.856ms, after reclaim=26.8177ms, drag cancel=972.6µs, PrintScreen cancel=567.8µs
+ok
+test guard::tests::stalled_parent_recovery ... parent process exit recovered in 6.5196ms
+ok
+test media::desktop_test::own_video_play_pause_resume_and_close ... test video playing=true, event delay 11.6823ms
+test video playing=false, event delay 10.7637ms
+test video playing=true, event delay 10.6573ms
+ok
+test media::tests::can_connect_to_media_manager ... ok
+test overlay::desktop_test::composition_visibility_and_recovery ... test tile background=6d3e07, overlay=acf900, transparent=6d3e07, protected=6d3e07
+startup=27.2009ms, first=8.998ms, warm=1.0709ms, flags before/hidden/after=1/Some(1)/1
+ok
+test overlay::desktop_test::startup_stages ... #0 launch request=18.0282ms, scene=3.3204ms, image=643µs, render=6.1699ms, remaining wait=23.6659ms, total=51.8274ms
+#1 launch request=14.46ms, scene=3.4642ms, image=567.7µs, render=2.7455ms, remaining wait=28.1473ms, total=49.3847ms
+#2 launch request=2.5567ms, scene=5.4742ms, image=796.9µs, render=3.8833ms, remaining wait=13.401ms, total=26.1121ms
+#3 launch request=2.5581ms, scene=3.6606ms, image=728.2µs, render=3.8479ms, remaining wait=16.8981ms, total=27.6929ms
+ok
+test platform::tests::startup_round_trip_in_disposable_key ... ok
+test policy::desktop_test::selection_window_lifetime ...
+running 1 test
+test policy::desktop_test::selection_window_lifetime ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 60 filtered out; finished in 0.10s
+
+ok
+test programs::tests::desktop_library ... AppsFolder returned 242 distinct rules (54 packaged)
+Start menu returned 193 distinct rules
+App Paths returned 79 distinct rules
+Merged program library has 456 distinct rules
+ok
+test ui::desktop_test::release_round_trip ... ok
+test ui::tests::render_pages ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 48 filtered out; finished in 12.65s

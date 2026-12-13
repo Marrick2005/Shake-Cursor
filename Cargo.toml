@@ -1,0 +1,64 @@
+[package]
+name = "shake-cursor"
+version = "0.1.0"
+edition = "2024"
+description = "Find the mouse pointer by shaking it on Windows"
+authors = ["Marrick"]
+license = "GPL-3.0-only"
+repository = "https://github.com/Marrick2005/Shake-Cursor"
+publish = false
+
+[[bin]]
+name = "ShakeCursor"
+path = "src/main.rs"
+
+[dependencies]
+windows-sys = { version = "0.61.2", features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Dwm",
+    "Win32_Graphics_Gdi",
+    "Win32_Graphics_GdiPlus",
+    "Win32_Security",
+    "Win32_System_Com",
+    "Win32_System_Diagnostics_ToolHelp",
+    "Win32_System_Environment",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Memory",
+    "Win32_System_Registry",
+    "Win32_System_RemoteDesktop",
+    "Win32_System_SystemInformation",
+    "Win32_System_SystemServices",
+    "Win32_System_Threading",
+    "Win32_System_WindowsProgramming",
+    "Win32_Storage_FileSystem",
+    "Win32_Storage_Packaging_Appx",
+    "Win32_UI_Accessibility",
+    "Win32_UI_Controls",
+    "Win32_UI_Controls_Dialogs",
+    "Win32_UI_HiDpi",
+    "Win32_UI_Input",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_Magnification",
+    "Win32_UI_Shell",
+    "Win32_UI_Shell_Common",
+    "Win32_UI_WindowsAndMessaging",
+] }
+windows-core = "0.101"
+windows-future = "0.101"
+windows-collections = "0.101"
+windows-numerics = "0.101"
+
+[dev-dependencies]
+windows-sys = { version = "0.61.2", features = [
+    "Win32_System_ProcessStatus",
+] }
+
+[build-dependencies]
+windows-bindgen = "0.103"
+
+[profile.release]
+opt-level = "s"
+codegen-units = 1
+lto = true
+strip = true
+panic = "abort"

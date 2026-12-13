@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- ShakeCursor, text select. Hotspot: 50% x 50%. -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 8Q50 8 50 21Q50 8 68 8M50 21V79M32 92Q50 92 50 79Q50 92 68 92M38 50H62" stroke="#ffffff" stroke-width="11"/>
+    <path d="M32 8Q50 8 50 21Q50 8 68 8M50 21V79M32 92Q50 92 50 79Q50 92 68 92M38 50H62" stroke="#102657" stroke-width="6"/>
+    <path d="M45 50H55" stroke="#42e8da" stroke-width="4"/>
+  </g>
+</svg>

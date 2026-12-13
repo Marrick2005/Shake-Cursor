@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100">
+  <!-- ShakeCursor, normal select. Hotspot: 8% x 6%. -->
+  <defs>
+    <linearGradient id="blue" x1="0%" y1="0%" x2="75%" y2="100%">
+      <stop offset="0%" stop-color="#2aa9ff"/>
+      <stop offset="100%" stop-color="#2146d7"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linejoin="round">
+    <path d="M8 6L83 52L50 57L66 86L50 94L34 65L12 85Z" fill="#ffffff" stroke="#12224b" stroke-width="8"/>
+    <path d="M8 6L83 52L50 57L66 86L50 94L34 65L12 85Z" fill="url(#blue)" stroke="#ffffff" stroke-width="4"/>
+  </g>
+  <path d="M15 17L59 45L33 38Z" fill="#8feaff"/>
+</svg>

@@ -1,0 +1,27 @@
+#pragma code_page(65001)
+1 ICON "app.ico"
+
+1 VERSIONINFO
+ FILEVERSION 0,1,0,0
+ PRODUCTVERSION 0,1,0,0
+ FILEOS 0x40004
+ FILETYPE 0x1
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "080404B0"
+        BEGIN
+            VALUE "FileDescription", "ShakeCursor · 摇晃放大光标"
+            VALUE "FileVersion", "0.1.0"
+            VALUE "InternalName", "ShakeCursor"
+            VALUE "LegalCopyright", "Copyright (C) Marrick · GPL-3.0-only"
+            VALUE "OriginalFilename", "ShakeCursor.exe"
+            VALUE "ProductName", "ShakeCursor"
+            VALUE "ProductVersion", "0.1.0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0804, 1200
+    END
+END
